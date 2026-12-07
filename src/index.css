@@ -42,13 +42,8 @@
     font-display: swap;
   }
   :root {
-    /* Typography */
-    --text-primary: #dee1de;
-    --text-secondary: #e7e7e7;
-    --text-muted: #9ca3af;
-
     /* Brand / Primary */
-    --brand-primary: #95c100;
+    /* --brand-primary: #95c100;
     --brand-primary-hover: #bb533e;
     --brand-secondary: #f1a501;
     --brand-secondary-hover: #dd9803;
@@ -59,19 +54,24 @@
     --brand-sky: #59b1e6;
     --brand-sky-light: #f1faff;
     --brand-surface: #fff1da;
-    --brand-muted: #e6ebf4;
+    --brand-muted: #e6ebf4; */
 
-    /* UI Colors */
-    /* --success: #22c55e;
-  --warning: #f59e0b;
-  --danger: #ef4444; */
+    
+    --color-primary: #1b2b20;
+    --color-secondary: #b39c7d;
+    --color-accent: #666b57;
+    --color-glow: #95c100;
+
+    /* --color-muted: #b1b1b1;
+    --color-gray: #9d9d9d;
+    --color-light: #ded8cc; */
+    --color-dark: #111c1f;
+    
 
     /* Background */
-    --bg: #ffffff;
+    --color-light: #f5f0ec;
     /* --bg-soft: #f9fafb; */
 
-    /* Border */
-    /* --border: #e5e7eb; */
 
     * {
       transition: all 200ms ease-in-out;
@@ -84,7 +84,7 @@
       @apply mt-40;
     }
     .swiper-pagination-bullet-active {
-      background: var(--brand-primary) !important;
+      background: var(--color-glow) !important;
     }
     .scroll-anim {
       opacity: 0;
@@ -119,16 +119,20 @@
       font-size: 60px;
       color: white;
     }
+    .img-holder{
+      @apply overflow-hidden;
+    }
   }
   html {
     direction: rtl;
     overflow-x: hidden !important;
   }
+
   body {
     margin: 0;
-    background: var(--bg);
+    background: var(--color-light);
     font-family: "Vazir", sans-serif;
-    color: var(--text-primary);
+    color: var(--color-dark);
     font-size: 14px;
     overflow-x: hidden !important;
   }
@@ -141,41 +145,45 @@
     flex-direction: column;
     box-sizing: border-box;
   }
-  h1 {
+    .h-giant {
     font-size: 10rem;
     line-height: 1.1;
     font-weight: 700;
   }
+   h1 {
+    @apply text-3xl md:text-5xl lg:text-[4rem] leading-[1.5] font-bold;
+  }
+
   h2 {
-    font-size: 2.25rem; /* ~36px */
-    line-height: 1.3;
-    font-weight: 500;
+    @apply text-2xl md:text-4xl lg:text-[2.25rem] leading-[1.5] font-bold;
   }
+
   h3 {
-    font-size: 1.75rem; /* ~28px */
-    line-height: 1.4;
-    font-weight: 500;
+    @apply text-xl md:text-3xl lg:text-[1.75rem] leading-[1.4] font-semibold;
   }
+
   h4 {
-    font-size: 1.5rem; /* ~24px */
-    line-height: 1.4;
-    font-weight: 500;
+    @apply text-lg md:text-2xl lg:text-[1.5rem] leading-[1.4] font-semibold;
   }
+
   h5 {
-    font-size: 1.25rem; /* ~20px */
-    line-height: 1.5;
-    font-weight: 500;
+    @apply text-base md:text-lg lg:text-[1.25rem] leading-[1.7] font-medium;
   }
+
   h6 {
-    font-size: 1rem; /* ~16px */
-    line-height: 1.5;
-    font-weight: 500;
+    @apply text-sm md:text-base lg:text-[1rem] leading-[1.5] font-medium;
   }
+
 }
 @layer components {
-  .app-container {
+  .app-container-portfo {
     @apply mx-auto;
     /* max-width: 1400px; */
     max-width: 100rem;
+  }
+    .app-container {
+    @apply mx-auto px-4 sm:px-6 lg:px-12;
+    /* max-width: 1400px; */
+    max-width: 85rem;
   }
 }
