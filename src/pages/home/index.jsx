@@ -1,6 +1,8 @@
 import Hero from "./components/Hero";
+import Portfolio from "./components/Portfolio";
 import Services from "./components/Services";
 import Technologies from "./components/Technologies";
+import WorkFlow from "./components/WorkFlow";
 
 const Home = () => {
   return (
@@ -8,6 +10,8 @@ const Home = () => {
       <Hero />
       <Services />
       <Technologies />
+      <Portfolio />
+      <WorkFlow />
     </div>
   );
 };

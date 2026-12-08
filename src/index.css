@@ -42,36 +42,18 @@
     font-display: swap;
   }
   :root {
-    /* Brand / Primary */
-    /* --brand-primary: #95c100;
-    --brand-primary-hover: #bb533e;
-    --brand-secondary: #f1a501;
-    --brand-secondary-hover: #dd9803;
-    --brand-accent: #006380;
-    --brand-accent-hover: #025169;
-    --brand-glow: #d5aee4;
-    --brand-glow-light: #f9f7ff;
-    --brand-sky: #59b1e6;
-    --brand-sky-light: #f1faff;
-    --brand-surface: #fff1da;
-    --brand-muted: #e6ebf4; */
-
-    
     --color-primary: #1b2b20;
     --color-secondary: #b39c7d;
     --color-accent: #666b57;
     --color-glow: #95c100;
 
     /* --color-muted: #b1b1b1;
-    --color-gray: #9d9d9d;
-    --color-light: #ded8cc; */
     --color-dark: #111c1f;
     
 
     /* Background */
     --color-light: #f5f0ec;
     /* --bg-soft: #f9fafb; */
-
 
     * {
       transition: all 200ms ease-in-out;
@@ -85,6 +67,10 @@
     }
     .swiper-pagination-bullet-active {
       background: var(--color-glow) !important;
+    }
+    .swiper-button-next,
+    .swiper-button-prev {
+      color: var(--color-glow) !important;
     }
     .scroll-anim {
       opacity: 0;
@@ -119,7 +105,7 @@
       font-size: 60px;
       color: white;
     }
-    .img-holder{
+    .img-holder {
       @apply overflow-hidden;
     }
   }
@@ -145,12 +131,12 @@
     flex-direction: column;
     box-sizing: border-box;
   }
-    .h-giant {
+  .h-giant {
     font-size: 10rem;
     line-height: 1.1;
     font-weight: 700;
   }
-   h1 {
+  h1 {
     @apply text-3xl md:text-5xl lg:text-[4rem] leading-[1.5] font-bold;
   }
 
@@ -173,7 +159,6 @@
   h6 {
     @apply text-sm md:text-base lg:text-[1rem] leading-[1.5] font-medium;
   }
-
 }
 @layer components {
   .app-container-portfo {
@@ -181,7 +166,7 @@
     /* max-width: 1400px; */
     max-width: 100rem;
   }
-    .app-container {
+  .app-container {
     @apply mx-auto px-4 sm:px-6 lg:px-12;
     /* max-width: 1400px; */
     max-width: 85rem;

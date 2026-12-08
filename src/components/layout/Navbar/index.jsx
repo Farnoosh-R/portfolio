@@ -91,7 +91,7 @@ const Navbar = () => {
       <div className="flex app-container items-center gap-4">
         {/* Logo */}
         <Link to="/">
-          <img src={logo} className="w-15" />
+          <img src={logo} className="w-15 rounded-2xl" />
         </Link>
 
         {/* Menu */}
