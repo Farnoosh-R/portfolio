@@ -27,8 +27,8 @@ const Hero = () => {
               <Button variant="primary" size="lg">
                 سفارش پروژه
               </Button>
-              <Button variant="secondary" size="lg">
-                نمونه کارها
+              <Button variant="secondary" size="lg" to="https://t.me/StudioFarSupportBot" external>
+               دریافت مشاوره
               </Button>
             </div>
             <img src={sentence} className="w-50" alt="" />

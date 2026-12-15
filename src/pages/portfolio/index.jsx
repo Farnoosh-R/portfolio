@@ -51,14 +51,14 @@ const Portfolio = () => {
   return (
     <div
       id="portfolio"
-      className="relative min-h-[100dvh] bg-cover overflow-y-auto flex flex-col gap-5 items-center justify-center scroll-anim"
+      className="relative min-h-[100dvh] bg-cover overflow-y-auto flex flex-col gap-5 items-center justify-center py-10"
       style={{
         backgroundImage: `url(${forest})`,
-        "--from": "scale(0.9)",
+        // "--from": "scale(0.9)",
       }}
     >
       <div className="absolute inset-0 bg-black/50 z-0" />
-      <div className="relative mt-20 app-container-portfo grid grid-cols-1 lg:grid-cols-2 border-3 border-white rounded-4xl overflow-hidden">
+      <div className="relative mt-20 app-container-portfo grid grid-cols-1 lg:grid-cols-2 border-3 border-white/20 rounded-4xl overflow-hidden">
         <div className="flex flex-col gap-4 p-10">
           <h2
             className="bg-center bg-cover bg-clip-text text-transparent drop-shadow-2xl block sm:hidden"
@@ -198,12 +198,12 @@ const Portfolio = () => {
           </div>
         </div>
       </div>
-      <div className="flex gap-1">
+      {/* <div className="flex gap-1">
         <div className="text-[var(--color-glow)]">Farnoosh</div>
         <div>Designed & Developed by</div>
         <div>|</div>
         <div>2026©</div>
-      </div>
+      </div> */}
     </div>
   );
 };

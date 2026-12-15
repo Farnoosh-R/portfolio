@@ -5,7 +5,7 @@ import MenuItem from "./menuItem.jsx";
 import { Link } from "react-router-dom";
 import logo from "../../../assets/images/logo.png";
 import { FaPhone } from "react-icons/fa";
-import { LuShoppingCart } from "react-icons/lu";
+import { LuShoppingCart, LuHeadset  } from "react-icons/lu";
 import Button from "../../shared/Button/index.jsx";
 
 const menuData = [
@@ -91,7 +91,7 @@ const Navbar = () => {
       <div className="flex app-container items-center gap-4">
         {/* Logo */}
         <Link to="/">
-          <img src={logo} className="w-15 rounded-2xl" />
+          <img src={logo} className="w-11 rounded-xl bg-[var(--color-light)]" />
         </Link>
 
         {/* Menu */}
@@ -118,20 +118,20 @@ const Navbar = () => {
         </div>
         <Button variant="glow">شروع یک پروژه</Button>
 
-        <div className="flex gap-3 items-center">
-          <div className="flex flex-col gap-2">
+        <div className="flex gap-1 items-center">
+          <div className="flex flex-col gap-1">
             <div className="text-[var(--color-light)] text-xs">
               مشاوره و پشتیبانی
             </div>
-            <div className="text-[var(--color-light)] text-xs">
-              12345678 - 21+
-            </div>
+            <a href="https://t.me/StudioFarSupportBot" className="text-[var(--color-glow)] hover:text-[var(--color-glow)]/70 text-xs" target="_blank" rel="noopener noreferrer">
+             ارتباط مستقیم با من
+            </a>
           </div>
           <a
             href=""
             className="flex justify-center items-center w-[35px] h-[35px] rounded-full"
           >
-            <FaPhone color="var(--color-glow)" size={18} />
+            <LuHeadset color="var(--color-glow)" size={18} />
           </a>
         </div>
 

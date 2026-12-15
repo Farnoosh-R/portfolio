@@ -1,3 +1,4 @@
+
 import { Link } from "react-router-dom";
 
 const Button = ({
@@ -5,6 +6,9 @@ const Button = ({
   children,
   variant = "primary",
   to,
+  external = false,
+  target = "_blank",
+  rel = "noopener noreferrer",
   btnType = "solid",
   size = "md",
   disabled = false,
@@ -28,10 +32,8 @@ const Button = ({
   const outlineVariants = {
     primary:
       "border border-[var(--color-primary)] text-[var(--color-primary)] hover:bg-[var(--color-primary)] hover:text-white",
-
     secondary:
       "border border-[var(--color-secondary)] text-[var(--color-secondary)] hover:bg-[var(--color-secondary)] hover:text-white",
-
     muted:
       "border border-[var(--color-muted)] text-[var(--color-muted)] hover:bg-[var(--color-muted)] hover:text-white",
   };
@@ -39,7 +41,6 @@ const Button = ({
   const gradientVariants = {
     primary:
       "bg-gradient-to-r from-[var(--color-primary-dark)] via-[var(--color-primary-light)] to-[var(--color-primary-dark)] text-white shadow-xl",
-
     secondary:
       "bg-gradient-to-r from-[var(--color-secondary-dark)] via-[var(--color-secondary-light)] to-[var(--color-secondary-dark)] text-white shadow-xl",
   };
@@ -54,33 +55,48 @@ const Button = ({
     variantClass = variants[variant];
   }
 
-  // const className = `${base} ${sizes[size]} ${variantClass}`;
   const className = `${base} ${sizes[size]} ${variantClass} ${
-  disabled ? "opacity-50 cursor-not-allowed pointer-events-none" : ""
-}`;
+    disabled ? "opacity-50 cursor-not-allowed pointer-events-none" : ""
+  }`;
+
+  if (to && external) {
+    return (
+      <a
+        href={to}
+        target={target}
+        rel={rel}
+        className={className}
+        aria-disabled={disabled}
+        onClick={disabled ? (e) => e.preventDefault() : undefined}
+      >
+        {children}
+      </a>
+    );
+  }
 
   if (to) {
     return (
-      <Link to={to} className={className}>
+      <Link
+        to={to}
+        className={className}
+        aria-disabled={disabled}
+        onClick={disabled ? (e) => e.preventDefault() : undefined}
+      >
         {children}
       </Link>
     );
   }
 
-  // return (
-  //   <button onClick={onClick} className={className}>
-  //     {children}
-  //   </button>
-  // );
   return (
-  <button
-    onClick={onClick}
-    className={className}
-    disabled={disabled}
-  >
-    {children}
-  </button>
-);
+    <button
+      onClick={onClick}
+      className={className}
+      disabled={disabled}
+      type="button"
+    >
+      {children}
+    </button>
+  );
 };
 
 export default Button;

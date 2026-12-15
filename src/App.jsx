@@ -4,6 +4,8 @@ import Portfolio from "./pages/portfolio";
 import Navbar from "./components/layout/Navbar";
 import Footer from "./components/layout/Footer";
 import Home from "./pages/home";
+import About from "./pages/about";
+import Contact from "./pages/contact";
 
 export function useScrollAnimation() {
   useEffect(() => {
@@ -40,6 +42,8 @@ function App() {
       <Routes>
         <Route  path="/" element={<Home />}/>
         <Route  path="/portfolio" element={<Portfolio />}/>
+        <Route  path="/about" element={<About />}/>
+        <Route  path="/contact" element={<Contact />}/>
       </Routes>
       <Footer />
     </>

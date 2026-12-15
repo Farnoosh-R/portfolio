@@ -1,6 +1,6 @@
-import technologies from "../../assets/images/technologies.jpg";
-import chef1 from "../../assets/images/chef1.jpg";
-import chef2 from "../../assets/images/chef2.jpg";
+import leaf from "../../assets/images/leaf.jpg";
+import lamp from "../../assets/images/lamp.jpg";
+import coffee from "../../assets/images/coffee.jpg";
 import sentence3 from "../../assets/images/sentence3.png";
 import { IoHeart } from "react-icons/io5";
 import { SiReact, SiJavascript, SiHtml5 } from "react-icons/si";
@@ -9,25 +9,25 @@ import { FaCss3Alt } from "react-icons/fa";
 
 const Technologies = () => {
   return (
-    <section id="technologies">
+    <section id="technologies" className="bg-[var(--color-accent)]/20 py-20">
       <div className="app-container">
         <div className="grid grid-cols-1 lg:grid-cols-2 place-items-center gap-10">
           <div className="flex gap-2">
             <div>
               <div className="img-holder overflow-hidden rounded-4xl border border-[var(--color-glow)]">
-                <img src={chef1} className="w-full h-100 object-cover" alt="" />
+                <img src={lamp} className="w-full h-100 object-cover" alt="" />
               </div>
             </div>
             <div className="relative flex flex-col gap-2 w-70">
               <div className="img-holder h-45 overflow-hidden rounded-4xl border border-[var(--color-glow)]">
                 <img
-                  src={technologies}
+                  src={leaf}
                   className="object-cover w-full h-full"
                   alt=""
                 />
               </div>
               <div className="img-holder h-50 overflow-hidden rounded-4xl border border-[var(--color-glow)]">
-                <img src={chef2} className="object-cover w-full" alt="" />
+                <img src={coffee} className="object-cover w-full" alt="" />
               </div>
 
               <img

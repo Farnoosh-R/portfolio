@@ -1,3 +1,4 @@
+import Cta from "./components/CTA";
 import Hero from "./components/Hero";
 import Portfolio from "./components/Portfolio";
 import Services from "./components/Services";
@@ -12,6 +13,7 @@ const Home = () => {
       <Technologies />
       <Portfolio />
       <WorkFlow />
+      <Cta />
     </div>
   );
 };

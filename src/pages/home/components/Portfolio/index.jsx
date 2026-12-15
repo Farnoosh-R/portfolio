@@ -71,7 +71,7 @@ const portfolioItems = [
 const Portfolio = () => {
   return (
     <section id="portfolio" className="py-20">
-      <div className="container mx-auto px-5">
+      <div className="app-container mx-auto px-5">
         <div className="flex flex-col gap-3 items-center mb-10">
           <h2>نمونه‌کارهای من</h2>
           <div className="text-[var(--color-primary)]/70">
