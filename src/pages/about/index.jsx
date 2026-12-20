@@ -9,7 +9,7 @@ const About = () => {
       <div className="app-container">
         <div className="grid grid-cols-1 lg:grid-cols-2 place-items-center">
           <div className="flex flex-col gap-3">
-            <div className="flex flex-col gap-3">
+            <div className="flex flex-col gap-5">
               <div className="">
                 <div className="tracking-[16px] text-[var(--color-primary)]/40">
                   ABOUT
@@ -30,7 +30,7 @@ const About = () => {
                 وب‌سایتی تبدیل بشن که واقعاً پاسخ‌گوی نیازتون باشه.
               </div>
               <div className="flex gap-2 mb-10">
-                <Button variant="glow" size="lg">شروع پروژه</Button>
+                <Button variant="glow" size="lg">سفارش پروژه</Button>
                 <Button variant="primary" size="lg" to="https://t.me/StudioFarSupportBot" external>نیاز به مشاوره دارم</Button>
               </div>
             </div>

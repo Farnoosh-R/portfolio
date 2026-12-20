@@ -53,6 +53,10 @@
 
     /* Background */
     --color-light: #f5f0ec;
+    --color-surface: #ffffff;
+    --color-background: #f5f0ec;
+    --color-border: #e9e4df;
+    --color-muted: #858585;
     /* --bg-soft: #f9fafb; */
 
     * {

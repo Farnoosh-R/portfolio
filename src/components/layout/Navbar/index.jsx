@@ -116,7 +116,7 @@ const Navbar = () => {
             ))}
           </ul>
         </div>
-        <Button variant="glow">شروع یک پروژه</Button>
+        <Button variant="glow" to="/start-project">شروع سفارش پروژه</Button>
 
         <div className="flex gap-1 items-center">
           <div className="flex flex-col gap-1">

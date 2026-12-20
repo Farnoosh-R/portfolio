@@ -6,6 +6,9 @@ import Footer from "./components/layout/Footer";
 import Home from "./pages/home";
 import About from "./pages/about";
 import Contact from "./pages/contact";
+import StartProject from "./pages/startProject";
+import ProjectDetails from "./pages/startProject/ProjectDetails";
+import ProjectTracking from "./pages/ProjectTracking";
 
 export function useScrollAnimation() {
   useEffect(() => {
@@ -34,16 +37,19 @@ export function useScrollAnimation() {
 function App() {
   useScrollAnimation();
 
- 
-
   return (
     <>
-    <Navbar />
+      <Navbar />
       <Routes>
-        <Route  path="/" element={<Home />}/>
-        <Route  path="/portfolio" element={<Portfolio />}/>
-        <Route  path="/about" element={<About />}/>
-        <Route  path="/contact" element={<Contact />}/>
+        <Route path="/" element={<Home />} />
+        <Route path="/portfolio" element={<Portfolio />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+
+        {/* Project Order */}
+        <Route path="/start-project" element={<StartProject />} />
+        <Route path="/start-project/:type" element={<ProjectDetails />} />
+        <Route path="/track-project" element={<ProjectTracking />} />
       </Routes>
       <Footer />
     </>

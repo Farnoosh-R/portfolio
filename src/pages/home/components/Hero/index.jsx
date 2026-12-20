@@ -24,7 +24,7 @@ const Hero = () => {
               <div className="w-[50px] h-[1px] bg-[var(--color-glow)]/50"></div>
             </div>
             <div className="flex gap-2">
-              <Button variant="primary" size="lg">
+              <Button variant="primary" size="lg" to="/start-project">
                 سفارش پروژه
               </Button>
               <Button variant="secondary" size="lg" to="https://t.me/StudioFarSupportBot" external>
