@@ -32,7 +32,7 @@ const Technologies = () => {
 
               <img
                 src={sentence3}
-                className="absolute -bottom-10 -left-30 w-50 object-cover"
+                className="absolute -bottom-10 left-0 lg:-left-30 w-50 object-cover"
                 alt=""
               />
             </div>

@@ -18,7 +18,11 @@ const Footer = () => {
       <div className="flex flex-col gap-7 app-container text-[var(--color-muted)]">
         <div className="grid grid-cols-1 lg:grid-cols-[2fr_1fr_1fr_1fr] gap-10">
           <div className="flex flex-col gap-3">
-            <img src={logo} className="w-11 bg-[var(--color-light)] rounded-xl" alt="" />
+            <img
+              src={logo}
+              className="w-11 bg-[var(--color-light)] rounded-xl"
+              alt=""
+            />
             <div>
               <div className="flex">
                 <h4 className="text-[var(--color-glow)]">FAR</h4>
@@ -42,6 +46,8 @@ const Footer = () => {
 
               <a
                 href="https://t.me/StudioFarSupportBot"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex items-center justify-center w-10 h-10 rounded-full transition-all duration-300 hover:-translate-y-1 hover:bg-[var(--color-accent)]/10 hover:shadow-md"
               >
                 <FaTelegram
@@ -83,17 +89,30 @@ const Footer = () => {
           </div>
           <div className="flex flex-col gap-3 mt-3 lg:mt-0 text-[var(--color-light)]">
             <h5 className="text-[var(--color-secondary)]">دسترسی</h5>
-            <Link to={"/"} className="text-[var(--color-light)]/80 hover:text-[var(--color-light)]/60">
-              صفحه اصلی
-            </Link>
-            <Link to={"/about"} className="text-[var(--color-light)]/80 hover:text-[var(--color-light)]/60">
+
+            <Link
+              to={"/about"}
+              className="text-[var(--color-light)]/80 hover:text-[var(--color-light)]/60"
+            >
               درباره ما
             </Link>
-            <Link to={"/contact"} className="text-[var(--color-light)]/80 hover:text-[var(--color-light)]/60">
+            <Link
+              to={"/contact"}
+              className="text-[var(--color-light)]/80 hover:text-[var(--color-light)]/60"
+            >
               تماس با ما
             </Link>
-            <Link to={"/blog"} className="text-[var(--color-light)]/80 hover:text-[var(--color-light)]/60">
-              مقالات
+            <Link
+              to={"/start-project"}
+              className="text-[var(--color-light)]/80 hover:text-[var(--color-light)]/60"
+            >
+              سفارش پروژه
+            </Link>
+            <Link
+              to={"/track-project"}
+              className="text-[var(--color-light)]/80 hover:text-[var(--color-light)]/60"
+            >
+              پیگیری پروژه
             </Link>
           </div>
           <div className="flex flex-col gap-3 mt-3 lg:mt-0">
@@ -122,17 +141,19 @@ const Footer = () => {
                 studiofar@gmail.com
               </div>
             </div>
-            
+
             <div className="relative flex gap-1">
-                <IoHeart color="var(--color-glow)" className="absolute top-2 -right-5" />
+              <IoHeart
+                color="var(--color-glow)"
+                className="absolute top-2 -right-5"
+              />
               <img src={sentence6} alt="" />
             </div>
-            
           </div>
         </div>
         <div className="copy-right flex gap-1 justify-center h-10 items-center text-[var(--color-light)]/20">
           <a href="#" className="hover:text-[var(--color-accent)]">
-            Farnoosh
+            StudioFar
           </a>
           <div>Designed & Developed by</div>
           <div>|</div>

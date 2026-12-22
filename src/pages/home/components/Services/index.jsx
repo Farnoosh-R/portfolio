@@ -25,7 +25,7 @@ const Services = () => {
             <div className="w-[50px] h-[1px] bg-[var(--color-glow)]/50"></div>
           </div>
         </div>
-        <div className="grid grid-cols-1 lg:grid-cols-5 gap-7 rounded-4xl bg-white shadow-2xl place-items-center p-7">
+        <div className="grid grid-cols-1 lg:grid-cols-5 gap-7 rounded-4xl bg-white shadow-2xl place-items-center p-7 scroll-anim" style={{ "--from": "translateY(100px)"}}>
           <div className="flex flex-col gap-5 items-center text-center lg:border-l lg:border-gray-200 lg:pl-5">
             <div className="bg-[var(--color-accent)]/10 w-fit p-4 rounded-full">
               <LuUserRound size="30px" color="var(--color-accent)" />

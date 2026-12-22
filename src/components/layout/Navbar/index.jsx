@@ -5,7 +5,7 @@ import MenuItem from "./menuItem.jsx";
 import { Link } from "react-router-dom";
 import logo from "../../../assets/images/logo.png";
 import { FaPhone } from "react-icons/fa";
-import { LuShoppingCart, LuHeadset  } from "react-icons/lu";
+import { LuShoppingCart, LuHeadset } from "react-icons/lu";
 import Button from "../../shared/Button/index.jsx";
 
 const menuData = [
@@ -43,7 +43,7 @@ const menuData = [
     path: "/portfolio",
   },
   {
-    label: "مقالات",
+    label: "مجله",
     path: "/blog",
   },
   {
@@ -53,6 +53,10 @@ const menuData = [
   {
     label: "تماس با من",
     path: "/contact",
+  },
+  {
+    label: "پیگیری پروژه",
+    path: "/track-project",
   },
 ];
 
@@ -116,20 +120,27 @@ const Navbar = () => {
             ))}
           </ul>
         </div>
-        <Button variant="glow" to="/start-project">شروع سفارش پروژه</Button>
+        <Button variant="glow" to="/start-project">
+          سفارش پروژه
+        </Button>
 
         <div className="flex gap-1 items-center">
           <div className="flex flex-col gap-1">
             <div className="text-[var(--color-light)] text-xs">
               مشاوره و پشتیبانی
             </div>
-            <a href="https://t.me/StudioFarSupportBot" className="text-[var(--color-glow)] hover:text-[var(--color-glow)]/70 text-xs" target="_blank" rel="noopener noreferrer">
-             ارتباط مستقیم با من
+            <a
+              href="https://t.me/StudioFarSupportBot"
+              className="text-[var(--color-glow)] hover:text-[var(--color-glow)]/70 text-xs"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              ارتباط مستقیم با من
             </a>
           </div>
           <a
             href=""
-            className="flex justify-center items-center w-[35px] h-[35px] rounded-full"
+            className="flex justify-center items-center rounded-full"
           >
             <LuHeadset color="var(--color-glow)" size={18} />
           </a>

@@ -20,7 +20,7 @@ const Cta = () => {
               </div>
               <div className="flex gap-3 items-center">
                 <img src={sentence4} className="w-40 " alt="" />
-                <div className="flex items-center gap-4">
+                <div className="flex items-center">
                   <a
                     href="https://t.me/StudioFarSupportBot"
                     className="group flex items-center justify-center w-10 h-10 rounded-full text-[var(--color-primary)]/70 transition-all duration-300 hover:bg-[#95c100]/10 hover:text-[var(--color-primary)] hover:-translate-y-1"
@@ -49,7 +49,7 @@ const Cta = () => {
             <IoRocketOutline size="70" color="var(--color-glow)" />
           </div>
           <div className="flex flex-col items-center col-span-2">
-            <img src={sentence5} className="-mb-12" alt="" />
+            <img src={sentence5} className="mb-0 lg:-mb-12" alt="" />
             <h2 className="text-[var(--color-accent)] mb-3">GROW YOUR BUSINESS</h2>
             <Button variant="glow" size="lg"  to="https://t.me/StudioFarSupportBot" external>نیاز به مشاوره دارم</Button>
           </div>

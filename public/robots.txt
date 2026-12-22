@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Disallow: /track-project
+
+Sitemap: https://studiofar.ir/sitemap.xml

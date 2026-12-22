@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet-async";
 import contact from "./assets/images/contact.jpg";
 // import { FaInstagram, FaTelegram, FaEnvelope } from "react-icons/fa";
 import { FaInstagram, FaTelegramPlane, FaEnvelope } from "react-icons/fa";
@@ -5,6 +6,23 @@ import { FaInstagram, FaTelegramPlane, FaEnvelope } from "react-icons/fa";
 const Contact = () => {
   return (
     <div id="contact" className="my-20 ">
+      <Helmet>
+        <title>تماس با استودیو فر | مشاوره و سفارش طراحی سایت</title>
+
+        <meta
+          name="description"
+          content="برای مشاوره طراحی سایت، دریافت اطلاعات درباره خدمات و ثبت درخواست همکاری با استودیو فر از طریق راه‌های ارتباطی با ما در تماس باشید."
+        />
+
+        <link rel="canonical" href="https://studiofar.ir/contact" />
+
+        <meta property="og:title" content="تماس با استودیو فر" />
+        <meta
+          property="og:description"
+          content="برای مشاوره و شروع پروژه طراحی سایت با استودیو فر در ارتباط باشید."
+        />
+        <meta property="og:url" content="https://studiofar.ir/contact" />
+      </Helmet>
       <div className="bg-[var(--color-primary)] py-20">
         <div className="app-container flex flex-col gap-2 ">
           <div className="tracking-[16px] text-[var(--color-light)]/20">
@@ -30,10 +48,12 @@ const Contact = () => {
           </div>
         </div>
       </div>
-
       <div className="app-container">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-2 place-content-center">
-          <div className="col-span-2 flex gap-10 justify-center items-center">
+          <div
+            className="col-span-2 flex gap-10 justify-center items-center scroll-anim"
+            style={{ "--from": "translateX(100px)" }}
+          >
             <a
               href="https://t.me/StudioFarSupportBot"
               className="flex flex-col gap-3 font-bold justify-center items-center"
@@ -45,7 +65,7 @@ const Contact = () => {
             </a>
 
             <a
-              href="https://t.me/StudioFarSupportBot"
+              href="#"
               className="flex flex-col gap-3 font-bold justify-center items-center"
               target="_blank"
               rel="noopener noreferrer"
@@ -54,7 +74,7 @@ const Contact = () => {
               <div>studiofar@gmail.com</div>
             </a>
             <a
-              href="https://t.me/StudioFarSupportBot"
+              href="#"
               className="flex flex-col gap-3 font-bold justify-center items-center"
               target="_blank"
               rel="noopener noreferrer"
@@ -63,7 +83,10 @@ const Contact = () => {
               <div>studiofar</div>
             </a>
           </div>
-          <div className="col-span-1">
+          <div
+            className="col-span-1 scroll-anim"
+            style={{ "--from": "translateY(-100px)" }}
+          >
             <div className="img-holder rounded-4xl mt-0 lg:-mt-60 border-2 border-[var(--color-glow)] h-130">
               <img
                 src={contact}

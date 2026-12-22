@@ -24,7 +24,7 @@ const WorkFlow = () => {
               </div>
             </div>
             <div className="flex flex-col lg:flex-row gap-5 lg:gap-30">
-              <div className="flex flex-col gap-5">
+              <div className="flex flex-col gap-5 scroll-anim" style={{ "--from": "translateX(100px)"}}>
                 <div className="flex gap-3 items-center">
                   <div className="flex text-[var(--color-glow)]/30 font-bold text-xl border-2 rounded-full p-5 w-7 h-7 justify-center items-center">
                     <div className="text-2xl text-[var(--color-glow)]">1</div>
@@ -64,7 +64,7 @@ const WorkFlow = () => {
                   </div>
                 </div>
               </div>
-              <div className="flex flex-col gap-5">
+              <div className="flex flex-col gap-5 scroll-anim" style={{ "--from": "translateX(200px)"}}>
                 <div>
                   <div className="flex gap-3 items-center">
                     <div className="flex text-[var(--color-glow)]/30 font-bold text-xl border-2 rounded-full p-5 w-7 h-7 justify-center items-center">

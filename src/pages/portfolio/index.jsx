@@ -1,7 +1,7 @@
 import SwiperSlider from "../../components/ui/slider/SwiperSlider";
 import slide1 from "../../assets/images/layout/slide1.png";
 import slide2 from "../../assets/images/layout/slide2.png";
-import slide3 from "../../assets/images/layout/slide3.jpg";
+import slide3 from "../../assets/images/layout/slide3.png";
 import slide4 from "../../assets/images/layout/slide4.png";
 import slide5 from "../../assets/images/layout/slide5.png";
 import forest from "../../assets/images/layout/forest.jpg";
@@ -13,6 +13,8 @@ import {
   FaLightbulb,
 } from "react-icons/fa";
 import { HiCheck } from "react-icons/hi";
+import Button from "../../components/shared/Button";
+import { Helmet } from "react-helmet-async";
 
 const Portfolio = () => {
   const slides = [
@@ -57,6 +59,26 @@ const Portfolio = () => {
         // "--from": "scale(0.9)",
       }}
     >
+      <Helmet>
+        <title>نمونه کار طراحی سایت | پروژه‌های استودیو فر</title>
+
+        <meta
+          name="description"
+          content="نمونه‌کارهای طراحی سایت استودیو فر را مشاهده کنید؛ مجموعه‌ای از پروژه‌های شخصی، شرکتی، فروشگاهی و لندینگ پیج با طراحی اختصاصی."
+        />
+
+        <link rel="canonical" href="https://studiofar.ir/portfolio" />
+
+        <meta
+          property="og:title"
+          content="نمونه‌کارهای طراحی سایت | استودیو فر"
+        />
+        <meta
+          property="og:description"
+          content="مشاهده پروژه‌های طراحی و پیاده‌سازی وب‌سایت استودیو فر."
+        />
+        <meta property="og:url" content="https://studiofar.ir/portfolio" />
+      </Helmet>
       <div className="absolute inset-0 bg-black/50 z-0" />
       <div className="relative mt-20 app-container-portfo grid grid-cols-1 lg:grid-cols-2 border-3 border-white/20 rounded-4xl overflow-hidden">
         <div className="flex flex-col gap-4 p-10">
@@ -69,7 +91,7 @@ const Portfolio = () => {
           <div className="h-giant text-white text-left drop-shadow-2xl -ml-9 hidden sm:block">
             TAL
           </div>
-   
+
           <SwiperSlider items={slides} />
         </div>
 
@@ -164,9 +186,14 @@ const Portfolio = () => {
                 </div>
               </div>
               <div className="flex flex-col gap-7 items-end">
-                <button className="w-fit text-lg bg-[var(--color-glow)] hover:bg-[#799c02] px-5 py-3 rounded-2xl cursor-pointer">
+                <Button
+                  variant="glow"
+                  size="lg"
+                  to="https://t.me/StudioFarSupportBot"
+                  external
+                >
                   تماس بگیرید
-                </button>
+                </Button>
                 <div className="flex justify-end gap-0 sm:gap-4">
                   <a
                     className="scroll-anim cursor-pointer p-2 hover:border hover:rounded-full transition-all duration-300 hover:text-white-500 hover:scale-125 hover:drop-shadow-[0_0_10px_rgba(197,257,0,1)]"

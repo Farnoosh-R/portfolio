@@ -9,7 +9,7 @@ const Hero = () => {
     <section id="hero">
       <div className="app-container">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-2">
-          <div className="flex flex-col items-center gap-5">
+          <div className="flex flex-col items-center gap-5 scroll-anim" style={{ "--from": "translateX(100px)"}}>
             <div className="flex flex-col items-center">
               <h1 className="text-[var(--color-primary)]">
                 طراحی و پیاده‌سازی
@@ -33,14 +33,14 @@ const Hero = () => {
             </div>
             <img src={sentence} className="w-50" alt="" />
           </div>
-          <div className="relative">
+          <div className="relative scroll-anim" style={{ "--from": "translateX(-100px)"}}>
             <img
               src={sentence1}
               className="absolute right-10 top-0  w-70"
               alt=""
             />
             <div className="absolute -top-10 left-10 w-[200px] h-[200px] -z-1 rounded-full bg-[#eadacb]"></div>
-            <div className="absolute top-3 -left-15 w-[400px] h-[400px] -z-1 rounded-full bg-[var(--color-primary)]"></div>
+            <div className="absolute top-3 left-0 lg:-left-15 w-[150px] h-[150px] lg:w-[400px] lg:h-[400px] -z-1 rounded-full bg-[var(--color-primary)]"></div>
 
             <div className="img-holder">
               <img src={hero} alt="hero" />

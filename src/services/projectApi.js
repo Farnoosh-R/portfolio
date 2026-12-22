@@ -5,18 +5,38 @@ if (!API_BASE_URL) {
   console.error("VITE_WP_API_URL is not configured.");
 }
 
+/**
+ * Build WordPress REST API URL using rest_route.
+ */
+function getProjectApiUrl(endpoint) {
+  const baseUrl = API_BASE_URL.replace(/\/+$/, "");
+
+  const route = `/studiofar/v1${endpoint}`;
+
+  return `${baseUrl}/?rest_route=${encodeURIComponent(route)}`;
+}
+
+/**
+ * Send request to Project REST API.
+ */
 async function projectApiRequest(endpoint, options = {}) {
   if (!API_BASE_URL) {
     throw new Error("آدرس API تنظیم نشده است.");
   }
 
-  const response = await fetch(`${API_BASE_URL}${endpoint}`, {
-    ...options,
-    headers: {
+  const isFormData = options.body instanceof FormData;
+
+  const headers = {
+    Accept: "application/json",
+    ...(!isFormData && {
       "Content-Type": "application/json",
-      Accept: "application/json",
-      ...options.headers,
-    },
+    }),
+    ...options.headers,
+  };
+
+  const response = await fetch(getProjectApiUrl(endpoint), {
+    ...options,
+    headers,
   });
 
   let result;
@@ -79,42 +99,68 @@ export function markProjectNotificationAsRead({
 }
 
 // ارسال فایل توسط مشتری
-export async function uploadProjectFile({
+export function uploadProjectFile({
   trackingToken,
   fileType,
   file,
 }) {
-  if (!API_BASE_URL) {
-    throw new Error("آدرس API تنظیم نشده است.");
-  }
-
   const formData = new FormData();
 
   formData.append("tracking_token", trackingToken);
   formData.append("file_type", fileType);
   formData.append("file", file);
 
-  const response = await fetch(`${API_BASE_URL}/projects/upload`, {
+  return projectApiRequest("/projects/upload", {
     method: "POST",
-    headers: {
-      Accept: "application/json",
-    },
     body: formData,
   });
-
-  let result;
-
-  try {
-    result = await response.json();
-  } catch {
-    throw new Error("پاسخ معتبری از سرور دریافت نشد.");
-  }
-
-  if (!response.ok) {
-    throw new Error(
-      result?.message || "ارسال فایل با مشکل مواجه شد."
-    );
-  }
-
-  return result;
 }
+
+
+// تأیید دموی پروژه توسط مشتری
+export function approveProjectDemo(trackingToken) {
+  return projectApiRequest("/projects/demo/approve", {
+    method: "POST",
+    body: JSON.stringify({
+      tracking_token: trackingToken,
+    }),
+  });
+}
+
+// درخواست اصلاح دمو توسط مشتری
+export function requestProjectDemoRevision({
+  trackingToken,
+  message,
+}) {
+  return projectApiRequest("/projects/demo/revision", {
+    method: "POST",
+    body: JSON.stringify({
+      tracking_token: trackingToken,
+      message,
+    }),
+  });
+}
+
+export function approveFinalVersion(trackingToken) {
+  return projectApiRequest("/projects/final/approve", {
+    method: "POST",
+    body: JSON.stringify({
+      tracking_token: trackingToken,
+    }),
+  });
+}
+
+export function requestFinalRevision({
+  trackingToken,
+  message,
+}) {
+  return projectApiRequest("/projects/final/revision", {
+    method: "POST",
+    body: JSON.stringify({
+      tracking_token: trackingToken,
+      message,
+    }),
+  });
+}
+
+
