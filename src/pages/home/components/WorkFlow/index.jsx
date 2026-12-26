@@ -35,44 +35,16 @@ const WorkFlow = () => {
                 </div>
                 <div className="flex gap-3 items-center">
                   <div className="flex text-[var(--color-glow)]/30 font-bold text-xl border-2 rounded-full p-5 w-7 h-7 justify-center items-center">
+                    <div className="text-2xl text-[var(--color-glow)]">2</div>
+                  </div>
+                  <div className="text-lg text-[var(--color-light)]">بررسی و تأیید اولیه</div>
+                </div>
+                <div className="flex gap-3 items-center">
+                  <div className="flex text-[var(--color-glow)]/30 font-bold text-xl border-2 rounded-full p-5 w-7 h-7 justify-center items-center">
                     <div className="text-2xl text-[var(--color-glow)]">3</div>
                   </div>
-                  <div className="text-lg text-[var(--color-light)]">امضای قرارداد</div>
-                </div>
-                <div className="flex gap-3 items-center">
-                  <div className="flex text-[var(--color-glow)]/30 font-bold text-xl border-2 rounded-full p-5 w-7 h-7 justify-center items-center">
-                    <div className="text-2xl text-[var(--color-glow)]">5</div>
-                  </div>
                   <div className="text-lg text-[var(--color-light)]">
-                    پرداخت پیش‌پرداخت (۲۰٪)
-                  </div>
-                </div>
-                <div className="flex gap-3 items-center">
-                  <div className="flex text-[var(--color-glow)]/30 font-bold text-xl border-2 rounded-full p-5 w-7 h-7 justify-center items-center">
-                    <div className="text-2xl text-[var(--color-glow)]">7</div>
-                  </div>
-                  <div className="text-lg text-[var(--color-light)]">
-                    تأیید دمو و پرداخت دوم (۲۰٪)
-                  </div>
-                </div>
-                <div className="flex gap-3 items-center">
-                  <div className="flex text-[var(--color-glow)]/30 font-bold text-xl border-2 rounded-full p-5 w-7 h-7 justify-center items-center">
-                    <div className="text-lg text-2xl text-[var(--color-glow)]">9</div>
-                  </div>
-                  <div className="text-lg text-[var(--color-light)]">
-                    تأیید نهایی و تسویه (۶۰٪)
-                  </div>
-                </div>
-              </div>
-              <div className="flex flex-col gap-5 scroll-anim" style={{ "--from": "translateX(200px)"}}>
-                <div>
-                  <div className="flex gap-3 items-center">
-                    <div className="flex text-[var(--color-glow)]/30 font-bold text-xl border-2 rounded-full p-5 w-7 h-7 justify-center items-center">
-                      <div className="text-2xl text-[var(--color-glow)]">2</div>
-                    </div>
-                    <div className="text-lg text-[var(--color-light)]">
-                      بررسی و تأیید اولیه
-                    </div>
+                   تنظیم و امضای قرارداد
                   </div>
                 </div>
                 <div className="flex gap-3 items-center">
@@ -80,15 +52,35 @@ const WorkFlow = () => {
                     <div className="text-2xl text-[var(--color-glow)]">4</div>
                   </div>
                   <div className="text-lg text-[var(--color-light)]">
-                    بررسی و تأیید قرارداد
+                   بررسی و تأیید قرارداد
                   </div>
                 </div>
                 <div className="flex gap-3 items-center">
                   <div className="flex text-[var(--color-glow)]/30 font-bold text-xl border-2 rounded-full p-5 w-7 h-7 justify-center items-center">
-                    <div className="text-2xl text-[var(--color-glow)]">6</div>
+                    <div className="text-lg text-2xl text-[var(--color-glow)]">5</div>
                   </div>
                   <div className="text-lg text-[var(--color-light)]">
-                    طراحی و ارائه دمو
+                   پرداخت پیش‌پرداخت (۴۰٪)
+                  </div>
+                </div>
+              </div>
+              <div className="flex flex-col gap-5 scroll-anim" style={{ "--from": "translateX(200px)"}}>
+                <div>
+                  <div className="flex gap-3 items-center">
+                    <div className="flex text-[var(--color-glow)]/30 font-bold text-xl border-2 rounded-full p-5 w-7 h-7 justify-center items-center">
+                      <div className="text-2xl text-[var(--color-glow)]">6</div>
+                    </div>
+                    <div className="text-lg text-[var(--color-light)]">
+                     طراحی و ارائه دمو
+                    </div>
+                  </div>
+                </div>
+                <div className="flex gap-3 items-center">
+                  <div className="flex text-[var(--color-glow)]/30 font-bold text-xl border-2 rounded-full p-5 w-7 h-7 justify-center items-center">
+                    <div className="text-2xl text-[var(--color-glow)]">7</div>
+                  </div>
+                  <div className="text-lg text-[var(--color-light)]">
+                   تأیید دمو
                   </div>
                 </div>
                 <div className="flex gap-3 items-center">
@@ -96,7 +88,15 @@ const WorkFlow = () => {
                     <div className="text-2xl text-[var(--color-glow)]">8</div>
                   </div>
                   <div className="text-lg text-[var(--color-light)]">
-                    تکمیل و ارائه نسخه نهایی
+                   تکمیل و ارائه نسخه نهایی
+                  </div>
+                </div>
+                <div className="flex gap-3 items-center">
+                  <div className="flex text-[var(--color-glow)]/30 font-bold text-xl border-2 rounded-full p-5 w-7 h-7 justify-center items-center">
+                    <div className="text-2xl text-[var(--color-glow)]">9</div>
+                  </div>
+                  <div className="text-lg text-[var(--color-light)]">
+                   تأیید نهایی و تسویه حساب (۶۰٪)
                   </div>
                 </div>
                 <div className="flex gap-3 items-center">

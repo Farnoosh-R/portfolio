@@ -14,9 +14,11 @@ import {
 
 import TrackingForm from "./components/TrackingForm";
 import ProjectOverview from "./components/ProjectOverview";
+import ProjectProgress from "./components/ProjectProgress.jsx";
 import ProjectTimeline from "./components/ProjectTimeline";
 import ProjectFileUpload from "./components/ProjectFileUpload";
 import ProjectSubmittedFiles from "./components/ProjectSubmittedFiles";
+import ProjectPaymentCard from "./components/ProjectPaymentCard";
 import ProjectNotifications from "./components/ProjectNotifications";
 import { Helmet } from "react-helmet-async";
 
@@ -178,7 +180,7 @@ const ProjectTracking = () => {
     if (!token || demoActionLoading) return;
 
     const confirmed = window.confirm(
-      "آیا از تأیید نسخه دمو اطمینان دارید؟ پس از تأیید، پروژه وارد مرحله پرداخت دوم می‌شود.",
+      "آیا از تأیید نسخه دمو اطمینان دارید؟ پس از تأیید، امکان ارسال رسید پیش‌پرداخت ۴۰٪ برای شما فعال می‌شود.",
     );
 
     if (!confirmed) return;
@@ -488,6 +490,13 @@ const ProjectTracking = () => {
         {project && !isLoading && (
           <div className="space-y-8">
             <ProjectOverview project={project} />
+            <ProjectProgress status={project.status} />
+
+            <ProjectPaymentCard
+              projectStatus={project.status}
+              paymentSummary={project.payment_summary}
+              bankDetails={project.bank_details}
+            />
 
             {/* نمایش دمو و دریافت تصمیم مشتری */}
             {project.demo_url &&

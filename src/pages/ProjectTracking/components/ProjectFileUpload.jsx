@@ -20,20 +20,14 @@ const fileOptions = [
   },
   {
     value: "first_payment",
-    title: "رسید پرداخت اول",
-    description: "رسید پرداخت مرحله اول (۲۰٪).",
-    icon: FaFileAlt,
-  },
-  {
-    value: "second_payment",
-    title: "رسید پرداخت دوم",
-    description: "رسید پرداخت مرحله دوم (۲۰٪).",
+    title: "رسید پیش‌پرداخت",
+    description: "پس از تأیید دمو، رسید پرداخت ۴۰٪ مبلغ پروژه را ارسال کن.",
     icon: FaFileAlt,
   },
   {
     value: "final_payment",
     title: "رسید پرداخت نهایی",
-    description: "رسید پرداخت مرحله نهایی (۶۰٪).",
+    description: "پس از تأیید نسخه نهایی، رسید پرداخت ۶۰٪ باقی‌مانده را ارسال کن.",
     icon: FaFileAlt,
   },
 ];
@@ -41,7 +35,6 @@ const fileOptions = [
 const allowedTypesByStatus = {
   awaiting_contract: ["contract"],
   awaiting_first_payment: ["first_payment"],
-  awaiting_second_payment: ["second_payment"],
   awaiting_final_payment: ["final_payment"],
 };
 

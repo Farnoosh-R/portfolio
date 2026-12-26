@@ -33,7 +33,7 @@ const Hero = () => {
             </div>
             <img src={sentence} className="w-50" alt="" />
           </div>
-          <div className="relative scroll-anim" style={{ "--from": "translateX(-100px)"}}>
+          <div className="relative mt-10 lg:mt-0 scroll-anim" style={{ "--from": "translateX(-100px)"}}>
             <img
               src={sentence1}
               className="absolute right-10 top-0  w-70"

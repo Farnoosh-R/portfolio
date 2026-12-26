@@ -145,7 +145,7 @@ const Footer = () => {
             <div className="relative flex gap-1">
               <IoHeart
                 color="var(--color-glow)"
-                className="absolute top-2 -right-5"
+                className="absolute top-0 right-0"
               />
               <img src={sentence6} alt="" />
             </div>
